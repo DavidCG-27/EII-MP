@@ -1,0 +1,3 @@
+Asociación --> Tiene como atributo al objeto
+Agregación --> Le paso los objetos como parámetros al constructor. Si el objeto desaparece, los objetos pasados como parámetros no desaparecen.
+Composición --> Se crean los objetos en el constructor. Si desaparece el objeto, desaparecen los creados también
